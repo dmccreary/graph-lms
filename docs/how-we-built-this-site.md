@@ -126,12 +126,11 @@ Use this to test the display formatting locally
 before you push your code up to the GitHub repo.
 
 
-```sh
-mkdoc gh-deploy
-```
-
-This pushes everything up to the GitHub Pages site.
-Note that it does not commit your code to GitHub.
+This site is now built and deployed automatically by a GitHub Actions
+workflow (`.github/workflows/docs.yml`) using
+[Zensical](https://zensical.org/) on every push to `main` — there is no
+longer a manual `mkdocs gh-deploy` step. Commit and push your changes to
+`main` and GitHub Pages updates on its own a minute or two later.
 
 ## Mkdocs Material Social Tags
 

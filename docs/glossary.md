@@ -172,7 +172,7 @@ In the graph LMS, digital credentials provide tamper-proof, portable evidence of
 
 See also: [Badge](#badge), [Enterprise Learner Records (ELR)](concepts/elr.md), [Verifiable Credentials](#verifiable-credentials)
 
-#### Enterprise Learner Records
+#### Enterprise Learner Records (ELR)
 
 Enterprise Learner Records (ELR) is an IEEE P2997 standard for comprehensive, portable learner records that go beyond traditional transcripts to include competencies, assessments, evidence, and lifelong learning achievements. ELR enables interoperability across educational institutions, employers, and credentialing organizations.
 
@@ -265,7 +265,7 @@ In the graph LMS, hyper-personalization tailors every aspect of the learning exp
 
 An online electronic textbook that adapts to the needs of the student.
 
-Intelligent textbooks can be classified into [five levels](#file-levels-of-intelligent-textbooks)
+Intelligent textbooks can be classified into [five levels](#five-levels-of-intelligent-textbooks)
 
 #### Journey Map
 
@@ -330,7 +330,7 @@ The collection and analysis of data about learners to improve education.
 
 In the graph LMS, learning analytics inform decisions on content personalization and instructional strategies.
 
-#### Learning Activity Metadata
+#### Learning Activity Metadata (LAM)
 
 Learning Activity Metadata (LAM) is the IEEE P2881 standard that defines comprehensive metadata for describing learning activities, resources, and content. LAM is one of the four foundational pillars of the [Total Learning Architecture](#total-learning-architecture), building upon [Learning Object Metadata](#learning-object-metadata-lom) with enhanced competency alignment and modern technical specifications.
 
@@ -340,7 +340,7 @@ In the graph LMS, LAM enables intelligent discovery and recommendation of learni
 
 See also: [Learning Activity Metadata (LAM)](concepts/lam.md), [Experience Index](#experience-index), [Learning Object Metadata (LOM)](#learning-object-metadata-lom)
 
-#### Learning Object Metadata
+#### Learning Object Metadata (LOM)
 
 Learning Object Metadata (LOM) is the IEEE 1484.12.1 standard established in 2002 for describing educational resources. LOM defined foundational categories including general information, lifecycle, technical specifications, educational characteristics, rights, relations, annotations, and classifications. It serves as the predecessor to [Learning Activity Metadata](#learning-activity-metadata-lam).
 
@@ -489,7 +489,7 @@ In the graph LMS, proficiency levels enable precise tracking of learner progress
 
 See also: [Reusable Competency Definitions (RCD)](concepts/rcd.md), [Competency Framework](#competency-framework)
 
-#### Question and Test Interoperability
+#### Question and Test Interoperability (QTI)
 
 Question and Test Interoperability (QTI) is an IMS Global (now 1EdTech) standard for representing assessment content, including questions, tests, response processing, and scoring rules. QTI enables interchange of assessment items and tests across different learning management systems and assessment platforms.
 
@@ -509,7 +509,7 @@ In the graph LMS, response processing enables automated scoring, partial credit,
 
 See also: [Question and Test Interoperability (QTI)](concepts/qti.md)
 
-#### Reusable Competency Definitions
+#### Reusable Competency Definitions (RCD)
 
 Reusable Competency Definitions (RCD) is the IEEE 1484.20.1 standard for describing knowledge, skills, abilities, and other behaviors (KSAOs) in a standardized, machine-readable format. RCD is one of the four foundational pillars of the [Total Learning Architecture](#total-learning-architecture), enabling common language for competencies across organizations.
 

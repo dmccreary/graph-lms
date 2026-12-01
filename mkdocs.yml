@@ -2,7 +2,7 @@ site_name: Graph Learning Management System
 site_description: 'Graph LMS Design Documents All content licensed Creative Commons ShareAlike Attribution Noncommercial'
 site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
-site_url: 'https://dmccreary.github.io/graph-lms'
+site_url: 'https://dmccreary.github.io/graph-lms/'
 repo_url: 'https://github.com/dmccreary/graph-lms'
 
 nav:
@@ -27,11 +27,7 @@ nav:
     - Introduction: arch/index.md
     - Core Systems: arch/core-systems.md
     - TLA: concepts/tla.md
-  
-  - View Data Model:
-    - Introduction: view-data-model/index.md
-    - View with Vis.js: view-data-model/view-model.html
-  
+
   - Prompts:
     - Introduction: prompts/index.md
     - Word Cloud: prompts/01-wordcloud/index.md
@@ -45,14 +41,12 @@ nav:
     - Sample Architecture Drawing: sims/sample-arch/index.md
     - Graph Integrated Learning Architecture: sims/graph-ila/index.md
     - xAPI Demo: sims/xapi-demo/index.md
-    - Graph Integrated Learning Architecture (GILA): sims/gila/index.md
     - Graph TLA Vis: sims/tla-vis/index.md
     - Templates: sims/templates/index.md
   
   - References: references.md
   - License: license.md
   - How We Built This Site: how-we-built-this-site.md
-  - Customization Checklist: checklist.md
   - Glossary: glossary.md
   - TLA Glossary: tla-glossary.md
   - Contact: contact.md
@@ -61,6 +55,8 @@ nav:
 edit_uri: 'blob/main/docs'
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
 
   logo: img/logo-180.png
   favicon: img/favicon.ico
@@ -81,6 +77,12 @@ theme:
 plugins:
   - search
 #  - social
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 markdown_extensions:
   - admonition
   - pymdownx.details
