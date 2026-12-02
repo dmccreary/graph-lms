@@ -11,6 +11,7 @@
 ![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
 ![MkDocs](https://img.shields.io/badge/docs-MkDocs-blue)
 ![Material for MkDocs](https://img.shields.io/badge/theme-Material-blue)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 ![GitHub Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-green)
 ![GitHub](https://img.shields.io/badge/source-GitHub-black)
 
@@ -69,16 +70,22 @@ conda activate mkdocs
 
 # Install dependencies
 pip install mkdocs "mkdocs-material[imaging]"
+pip install zensical  # the Rust-based successor to MkDocs, also supported
 
 # Serve locally at http://localhost:8000
 mkdocs serve
+# or: zensical serve
 
 # Build static site
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# or: zensical build -s
 ```
+
+### Deploy
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Python Data Visualization
 
@@ -134,6 +141,7 @@ This project is made possible by the following open source software:
 ### Core Technologies
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful and responsive documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** - Programming language and ecosystem
 
 ### Python Libraries
